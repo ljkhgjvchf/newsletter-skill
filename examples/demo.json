@@ -1,0 +1,40 @@
+{
+  "title": "Brightside Black Friday",
+  "lang": "en",
+  "preheader": "Save up to $99. The offer ends Friday 27 November at 23:59.",
+  "cta_url": "https://example.com/pricing/?utm_source=email&utm_medium=main_list&utm_campaign=bf_2026",
+  "brand": {
+    "name": "Brightside",
+    "ink": "#1f2a44", "hero_bg": "#e6efff", "body_bg": "#fbf8f2", "page_bg": "#eceae4",
+    "accent": "#ff5a36", "accent_dark": "#c8401f", "check": "#2bb673", "sub": "#5b6478", "line": "#e6e0d4",
+    "font": "Nunito,Arial,sans-serif", "shadow_rgb": "31,42,68",
+    "dark_card": "#1f2a44", "light_text": "#fbf8f2", "muted_on_dark": "#b9c2d6",
+    "pill_on_dark": "#33406a", "line_on_dark": "#3a4670", "price_on_dark": "#ff8a6b"
+  },
+  "hero": {
+    "eyebrow": "Black Friday",
+    "kicker": "up to",
+    "big": "-30%",
+    "headline": "Save up to $99 on your child's English course",
+    "intro": "Hi {{first_name}}, kids learn English by playing, 10 minutes a week.",
+    "deadline": "⏰ Ends Friday 27 November, 23:59",
+    "cta": "Get the discount"
+  },
+  "hero_image": {"src": "https://placehold.co/1200x1040/e6efff/1f2a44/png?text=Hero+photo", "alt": "Hero photo"},
+  "prices": {
+    "eyebrow": "Black Friday prices",
+    "title": "Pick your plan",
+    "best": {"ribbon": "★ Biggest saving", "name": "Globetrotter", "term": "24 months", "price": "$230", "old": "$329", "per_month": "$9.58 a month", "save": "Save $99", "pct": "-30%", "features": ["104 videos", "1000+ activity sheets", "Lowest monthly price"]},
+    "pair": [
+      {"name": "Adventurer", "term": "12 months", "price": "$185", "old": "$249", "per_month": "$15.42 a month", "save": "Save $64", "pct": "-26%", "features": ["500+ activity sheets", "5 live workshops", "Spanish and German videos"]},
+      {"name": "Explorer", "term": "12 months", "price": "$119", "old": "$149", "per_month": "$9.92 a month", "save": "Save $30", "pct": "-20%", "features": ["52 videos, one a week"]}
+    ]
+  },
+  "steps": {
+    "eyebrow": "How it works",
+    "title": "Three steps, then play",
+    "items": [["Pick your plan", "By Friday 27 November, with the discount."], ["10 minutes a week", "Your child watches a short video and plays."], ["No homework", "Words and phrases stick through games."]]
+  },
+  "final": {"eyebrow": "Last days", "title": "Prices go up on Saturday", "text": "Back to $149, $249 and $329.", "cta": "Claim it", "signoff": "See you soon,<br><b>The Brightside team</b>"},
+  "footer": {"site_url": "https://example.com/", "site_label": "example.com", "note": "Black Friday prices valid until 27 November 2026 at 23:59."}
+}
